@@ -1,0 +1,6 @@
+{
+  "name": "The Valley Principle — Cinematic Motion Graphics",
+  "description": "A 2-minute black, red, and white motion graphics documentary film demonstrating how the valley of struggle creates faster descent and greater momentum than the linear path.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
